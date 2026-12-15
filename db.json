@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rūta",
+      "email": "ruta@example.test",
+      "password": "ruta-demo"
+    },
+    {
+      "id": 2,
+      "name": "Matas",
+      "email": "matas@example.test",
+      "password": "matas-demo"
+    },
+    {
+      "name": "Ieva",
+      "email": "ieva@example.test",
+      "password": "ieva-demo",
+      "id": 3
+    }
+  ],
+  "favorites": [
+    {
+      "id": "1-1",
+      "userId": 1,
+      "recipeId": 1,
+      "name": "Classic Margherita Pizza",
+      "image": "https://cdn.dummyjson.com/recipe-images/1.webp",
+      "cuisine": "Italian"
+    },
+    {
+      "id": "1-5",
+      "userId": 1,
+      "recipeId": 5,
+      "name": "Mango Salsa Chicken",
+      "image": "https://cdn.dummyjson.com/recipe-images/5.webp",
+      "cuisine": "Mexican"
+    }
+  ]
+}
